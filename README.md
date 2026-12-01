@@ -1,3 +1,5 @@
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/93418337-e25d-4405-88e8-6f9c967bb1f8" />
+
 ### 📐 Morphs FieldKit v1.0 — Pocket Hardware & DIY Multi-Tool
 **Zero Ads. Zero Tracking. 100% Offline. One-Time Unlock Keys.**
 
